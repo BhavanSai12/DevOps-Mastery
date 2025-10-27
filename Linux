@@ -1,0 +1,490 @@
+What is Linux?
+Linux is a free and open-source operating system kernel created by Linus Torvalds in 1991. It serves as the foundation for many operating systems called Linux distributions (distros). Linux powers everything from smartphones and embedded devices to servers and supercomputers, making it one of the most important technologies in modern computing.
+
+Why Learn Linux?
+- Server dominance in web infrastructure
+
+- Essential for software development and DevOps
+
+- High demand for Linux skills in tech industry
+
+- Cost effective with no licensing fees
+
+- Enhanced security compared to other systems
+
+- Complete system customization control
+
+Linux Distributions Overview
+- Ubuntu: User-friendly, great for beginners
+
+- CentOS/RHEL: Enterprise-focused, corporate standard
+
+- Debian: Stable foundation for many distributions
+
+- Fedora: Cutting-edge features from Red Hat
+
+- Arch Linux: Minimalist, highly customizable
+
+- SUSE: Enterprise-grade with European focus
+
+Linux Architecture
+- Kernel: Manages hardware and system resources
+
+- Shell: Command-line interface for system interaction
+
+- File System: Hierarchical structure from root (/)
+
+- Processes: Running programs managed by kernel
+
+- Users and Groups: Security and access control model
+
+- Package Manager: Software installation and management
+
+Essential Linux Concepts
+- Everything is a file (devices, processes, system info)
+
+- Case sensitive commands, filenames, and paths
+
+- Multi-user system supporting simultaneous users
+
+- Command line power for most system tasks
+
+- Package-based software distribution model
+
+- Open source philosophy with available source code
+
+
+What is the Linux Command Line?
+The Linux command line, accessed through a terminal or shell, is a text-based interface for interacting with the operating system. It provides direct access to system functions and is often more powerful and efficient than graphical interfaces.
+
+Why Master Command Line Basics?
+- Many tasks are faster via command line than GUI
+
+- Commands can be scripted and automated
+
+- Essential for managing remote servers via SSH
+
+- Access to advanced system functions not available in GUI
+
+- Same commands work across different Linux distributions
+
+- Command line often works when GUI fails
+
+Linux File System Hierarchy
+- / (root): Top-level directory containing all others
+
+- /home: User home directories
+
+- /etc: System configuration files
+
+- /var: Variable data like logs and databases
+
+- /usr: User programs and applications
+
+- /tmp: Temporary files cleared on reboot
+
+- /bin: Essential system binaries
+
+- /opt: Optional/third-party software
+
+Basic Command Structure
+Commands follow this pattern: command [options] [arguments]
+
+- ls -l /home (command, option, argument)
+
+- mkdir -p test/nested (nested directory creation)
+
+- cp file1.txt backup/ (copy source to destination)
+
+Essential Navigation Commands
+- pwd: Print current working directory
+
+- ls: List directory contents (ls -la for detailed view)
+
+- cd: Change directory (cd .. for parent, cd ~ for home)
+
+- find: Search for files and directories
+
+- locate: Fast file search using database
+
+- which: Find location of commands
+
+File Operations
+- touch: Create empty files or update timestamps
+
+- cp: Copy files and directories (cp -r for recursive)
+
+- mv: Move/rename files and directories
+
+- rm: Remove files (rm -r for directories)
+
+- mkdir: Create directories (mkdir -p for nested)
+
+- rmdir: Remove empty directories
+
+Text Viewing Commands
+- cat: Display entire file content
+
+- less/more: View file content page by page
+
+- head: Show first lines of file
+
+- tail: Show last lines of file (tail -f for real-time)
+
+- grep: Search text patterns in files
+
+Getting Help
+- man: Manual pages for detailed command help
+
+- --help: Quick command help option
+
+- info: Detailed information pages
+
+- apropos: Search manual pages by keyword
+
+Command Line Tips
+- Tab completion for commands and paths
+
+- Up/down arrows to navigate command history
+
+- Wildcards: * for multiple, ? for single character
+
+- Pipes: | to chain commands together
+
+- Background: & to run commands in background
+
+
+
+
+What is the Linux File System?
+The Linux file system is a hierarchical structure organizing all files and directories. Unlike Windows with drive letters, Linux uses a single tree structure starting from root (/). Everything in Linux is treated as a file, including directories, devices, and processes.
+
+Linux File System Hierarchy Standard (FHS)
+- /bin: Essential system binaries (ls, cp, mv)
+
+- /sbin: System administration binaries
+
+- /etc: System configuration files
+
+- /home: User home directories
+
+- /var: Variable data (logs, databases, mail)
+
+- /usr: User programs and data
+
+- /tmp: Temporary files
+
+- /proc: Virtual file system with process information
+
+- /dev: Device files
+
+- /mnt: Mount points for temporary file systems
+
+Understanding File Permissions
+Linux permission system based on three user types:
+
+- Owner (u): The user who owns the file
+
+- Group (g): Users in the file's group
+
+- Others (o): All other users
+
+Three permission types:
+
+- Read (r): View file contents or list directory
+
+- Write (w): Modify file contents or create/delete in directory
+
+- Execute (x): Run file as program or enter directory
+
+Permission Representation
+Two formats for showing permissions:
+
+- Symbolic: rwxrwxrwx (owner, group, others)
+
+- Numeric: 755 (4=read, 2=write, 1=execute)
+
+Common examples:
+
+- rwxr-xr-x (755): Owner full, others read/execute
+
+- rw-r--r-- (644): Owner read/write, others read only
+
+- rwx
+
+(700): Owner full access, no others access
+File Ownership
+Every file has owner and group:
+
+- Owner: Individual user who owns the file
+
+- Group: Group of users sharing access
+
+- chown: Change ownership
+
+- chgrp: Change group ownership
+
+- chmod: Change permissions
+
+Special Permissions
+- Sticky Bit: Prevents deletion by non-owners
+
+- SUID: Execute with owner's permissions
+
+- SGID: Execute with group's permissions
+
+- umask: Default permissions for new files
+
+File Types in Linux
+- Regular files (-): Standard files containing data
+
+- Directories (d): Containers for other files
+
+- Symbolic links (l): Pointers to other files
+
+- Device files (b/c): Hardware device interfaces
+
+- Named pipes (p): Inter-process communication
+
+- Sockets (s): Network communication endpoints
+
+
+
+
+Why Text Processing Matters in Linux?
+Linux systems generate massive amounts of text data - log files, configuration files, command output, and data files. Text processing is essential for system administration, data analysis, automation, and troubleshooting.
+
+Essential Text Processing Tools
+- grep: Search and filter text patterns
+
+- sed: Stream editor for filtering and transforming text
+
+- awk: Pattern scanning and processing language
+
+- cut: Extract columns from text
+
+- sort: Sort lines of text
+
+- uniq: Remove duplicate lines
+
+- wc: Count lines, words, and characters
+
+- tr: Translate or delete characters
+
+The Grep Command Family
+grep searches text using patterns:
+
+- grep pattern file: Basic pattern search
+
+- grep -i pattern file: Case-insensitive search
+
+- grep -r pattern directory: Recursive search
+
+- grep -v pattern file: Invert match (non-matching)
+
+- grep -n pattern file: Show line numbers
+
+- egrep/grep -E: Extended regular expressions
+
+- fgrep/grep -F: Fixed strings (no regex)
+
+Stream Editor (sed)
+sed performs text transformations:
+
+- sed 's/old/new/g' file: Replace all occurrences
+
+- sed '/pattern/d' file: Delete lines matching pattern
+
+- sed -n '5,10p' file: Print lines 5-10
+
+- sed -i 's/old/new/g' file: In-place editing
+
+- sed '/pattern/a\text' file: Add text after matches
+
+AWK Programming Language
+awk for field-based processing:
+
+- awk '{print $1}' file: Print first field
+
+- awk -F: '{print $1}' file: Use colon separator
+
+- awk 'NR > 1' file: Skip first line
+
+- awk '{sum += $1} END {print sum}' file: Sum column
+
+- awk '/pattern/ {print $0}' file: Print matches
+
+Text Editors Overview
+vim (Vi Improved):
+
+- Modal editor with Normal, Insert, Visual, Command modes
+
+- Powerful for large files and remote editing
+
+- Steep learning curve but extremely efficient
+
+- Available on virtually every Linux system
+
+nano:
+
+- Simple, intuitive editor good for beginners
+
+- Shows keyboard shortcuts at bottom
+
+- Similar to GUI text editors
+
+Vim Basics
+- Mode switching: i (insert), Esc (normal), : (command)
+
+- Navigation: h,j,k,l or arrow keys
+
+- Save/quit: :w (save), :q (quit), :wq (save and quit)
+
+- Search: /pattern (forward), ?pattern (backward)
+
+- Copy/paste: yy (copy line), p (paste), dd (delete)
+
+Regular Expressions Basics
+- . : Any single character
+
+- * : Zero or more of previous character
+
+- ^ : Start of line
+
+- $ : End of line
+
+- [abc] : Any character in brackets
+
+- [0-9] : Any digit
+
+- \+ : One or more (extended regex)
+
+- \? : Zero or one (extended regex)
+
+
+
+
+
+
+What is Linux Multi-User System?
+Linux is designed as a multi-user operating system where multiple users can work simultaneously. Each user has their own account, home directory, and permissions. The system uses users and groups to control access to resources.
+
+Why User Management Matters?
+- Security: Control who can access what resources
+
+- Organization: Separate different users' data and configs
+
+- Resource Control: Limit what users can do on system
+
+- Auditing: Track who performed what actions
+
+- Collaboration: Enable multiple users to work securely
+
+- Service Accounts: Run services under dedicated accounts
+
+User Account Types
+- Root User: System administrator with unlimited privileges (UID 0)
+
+- System Users: Service accounts for daemons (UID 1-999)
+
+- Regular Users: Normal user accounts for people (UID 1000+)
+
+- Service Users: Accounts for specific applications
+
+User Account Information
+User data stored in several files:
+
+- /etc/passwd: User account information
+
+- /etc/shadow: Encrypted passwords and policies
+
+- /etc/group: Group definitions and memberships
+
+- /etc/gshadow: Group passwords and administrators
+
+- /home/username: User's home directory
+
+Essential User Commands
+- useradd: Create new user accounts
+
+- userdel: Delete user accounts
+
+- usermod: Modify existing user accounts
+
+- passwd: Change user passwords
+
+- su: Switch user identity
+
+- sudo: Execute commands as another user
+
+- whoami: Display current username
+
+- id: Show user and group IDs
+
+Group Management
+Groups are collections of users sharing permissions:
+
+- Primary Group: User's main group (set at creation)
+
+- Secondary Groups: Additional groups user belongs to
+
+- Group permissions apply to all group members
+
+- Files created inherit the user's primary group
+
+Group Commands
+- groupadd: Create new groups
+
+- groupdel: Delete groups
+
+- groupmod: Modify group settings
+
+- gpasswd: Manage group memberships
+
+- newgrp: Switch to different primary group temporarily
+
+- groups: Show which groups a user belongs to
+
+sudo Configuration
+sudo allows users to run commands with elevated privileges:
+
+- Configured in /etc/sudoers file
+
+- Use visudo to edit safely
+
+- Can grant specific commands or full access
+
+- Logs all sudo usage for security auditing
+
+- Timeout settings control privilege duration
+
+Password Policies
+Linux supports various password policies:
+
+- Password aging: Force regular password changes
+
+- Complexity requirements: Minimum length, character types
+
+- Account locking: Lock accounts after failed attempts
+
+- Password history: Prevent reusing recent passwords
+
+- Expiration warnings: Notify before password expires
+
+Best Practices
+- Use sudo instead of logging in as root
+
+- Create service accounts for applications
+
+- Use strong passwords and enable policies
+
+- Regularly audit and remove unused accounts
+
+- Use groups to manage permissions efficiently
+
+- Monitor user activity through logs
+
+- Implement proper password aging policies
+
+
+
